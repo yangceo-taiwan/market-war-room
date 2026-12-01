@@ -1,8 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T08:01:49.834Z",
+  "updatedAt": "2026-12-01T05:43:57.731Z",
   "status": "ok",
   "items": [
+    {
+      "id": "9cb37f2d294e3b",
+      "title": "臺灣證券交易所針對裕慶金屬股份有限公司（裕慶-KY，證券代號： 6957）違反重大訊息規定，處以新臺幣3萬元之違約金",
+      "titleZh": "臺灣證券交易所針對裕慶金屬股份有限公司（裕慶-KY，證券代號： 6957）違反重大訊息規定，處以新臺幣3萬元之違約金",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-11-30T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a22bf154ab0691"
+    },
+    {
+      "id": "65d4cb4d879d71",
+      "title": "ETF配息、不配息各有千秋！解析市場趨勢與收益分配機制",
+      "titleZh": "ETF配息、不配息各有千秋！解析市場趨勢與收益分配機制",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-11-30T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a22be812f3068d"
+    },
+    {
+      "id": "ea7ac6403a9417",
+      "title": "鋐寶科技股份有限公司(鋐寶科技，公司代號：6674)因進行股份轉換，其有價證券自115年12月23日起停止買賣，並於115年12月31日起終止上市",
+      "titleZh": "鋐寶科技股份有限公司(鋐寶科技，公司代號：6674)因進行股份轉換，其有價證券自115年12月23日起停止買賣，並於115年12月31日起終止上市",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-11-30T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a22bc295db0669"
+    },
+    {
+      "id": "c2cacaf351bd0b",
+      "title": "上週外資在集中市場賣超2,818.02億元，賣超永豐金15.66萬張最多，另買超國泰金7.02萬張最多",
+      "titleZh": "上週外資在集中市場賣超2,818.02億元，賣超永豐金15.66萬張最多，另買超國泰金7.02萬張最多",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-11-30T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a22a7b91d30661"
+    },
     {
       "id": "297c09f28ba2be",
       "title": "貝萊德投信募集發行之貝萊德iShares安碩世界黃金礦業ETF傘型證券投資信託基金之貝萊德iShares安碩世界黃金ETF及貝萊德iShares安碩世界礦業ETF，自115年12月1日起掛牌上市，並得辦理融資融券。",
@@ -58,15 +94,6 @@
       "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a2177983d30619"
     },
     {
-      "id": "e619e8712e44e9",
-      "title": "證交所偕創新板企業參展2026臺灣-北美醫療生技產業論壇 助攻企業拓展國際業務",
-      "titleZh": "證交所偕創新板企業參展2026臺灣-北美醫療生技產業論壇 助攻企業拓展國際業務",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-11-26T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a21738c8380615"
-    },
-    {
       "id": "f0784a636c3b35",
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "titleZh": "【央行｜英文原題待人工校訂】Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -92,33 +119,6 @@
       "publishedAt": "2026-11-25T14:10:24.000Z",
       "category": "法規",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting"
-    },
-    {
-      "id": "d1f71c38346160",
-      "title": "資本市場服務團攜手PwC 推動優質企業啟航邁向資本市場交流會圓滿落幕",
-      "titleZh": "資本市場服務團攜手PwC 推動優質企業啟航邁向資本市場交流會圓滿落幕",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-11-25T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a21263d83805e3"
-    },
-    {
-      "id": "0a7be50097cd6d",
-      "title": "證交所舉辦115年度證券商反詐騙評鑑活動頒獎典禮暨高階主管業務及反詐宣導會圓滿成功，20家證券商獲頒卓越獎，攜手織密證券業防詐網",
-      "titleZh": "證交所舉辦115年度證券商反詐騙評鑑活動頒獎典禮暨高階主管業務及反詐宣導會圓滿成功，20家證券商獲頒卓越獎，攜手織密證券業防詐網",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-11-25T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a21206026105df"
-    },
-    {
-      "id": "fbadc04aed8bfe",
-      "title": "資本市場服務團攜手資誠 推動優質企業邁向資本市場座談會圓滿落幕",
-      "titleZh": "資本市場服務團攜手資誠 推動優質企業邁向資本市場座談會圓滿落幕",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-11-25T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a21561da2e05e7"
     },
     {
       "id": "04af64fc022b29",
