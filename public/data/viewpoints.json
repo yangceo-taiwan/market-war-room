@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T05:43:57.731Z",
+  "updatedAt": "2026-12-02T13:03:29.551Z",
   "marketFacts": [
     "市場溫度 60/100，規則判定為中性偏穩。",
     "主要指數日線結構：偏多；小時線因免費穩定來源不足，暫列 mixed。",
-    "VIX：23.81；Total Put/Call：0.89。",
-    "美債 10Y–2Y 利差：0.25 個百分點。",
+    "VIX：21.96；Total Put/Call：0.88。",
+    "美債 10Y–2Y 利差：0.19 個百分點。",
     "主要資料來源本次更新正常。"
   ],
   "knifeGod": null,
@@ -29,21 +29,21 @@
       "id": "vix",
       "name": "波動率",
       "lamp": "yellow",
-      "value": "23.81",
+      "value": "21.96",
       "reason": "VIX 高於 25 轉橘"
     },
     {
       "id": "putcall",
       "name": "Put/Call",
       "lamp": "yellow",
-      "value": "0.89",
+      "value": "0.88",
       "reason": "情緒是否進入極端"
     },
     {
       "id": "yield",
       "name": "殖利率",
       "lamp": "green",
-      "value": "0.25%",
+      "value": "0.19%",
       "reason": "10Y–2Y 利差"
     },
     {
