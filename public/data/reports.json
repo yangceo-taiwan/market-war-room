@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T13:03:29.551Z",
+  "updatedAt": "2026-12-03T17:14:18.313Z",
   "reports": [
+    {
+      "date": "2026-12-03",
+      "session": "morning",
+      "generatedAt": "2026-12-03T17:14:18.313Z",
+      "temperature": {
+        "score": 60,
+        "label": "中性偏穩",
+        "lamp": "yellow"
+      },
+      "dailyTrend": "mixed",
+      "conclusion": "訊號中性偏穩，適合觀察確認而非追逐單一題材。",
+      "verification": null
+    },
     {
       "date": "2026-12-02",
       "session": "night",
@@ -3497,19 +3510,6 @@
       },
       "dailyTrend": "bull",
       "conclusion": "風險偏好較佳，但仍應等待價格確認。 部分來源正在沿用舊值，結論信心需下調。",
-      "verification": null
-    },
-    {
-      "date": "2026-07-31",
-      "session": "morning",
-      "generatedAt": "2026-07-31T16:54:20.226Z",
-      "temperature": {
-        "score": 60,
-        "label": "中性偏穩",
-        "lamp": "yellow"
-      },
-      "dailyTrend": "bull",
-      "conclusion": "訊號中性偏穩，適合觀察確認而非追逐單一題材。",
       "verification": null
     }
   ]

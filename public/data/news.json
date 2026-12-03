@@ -1,12 +1,30 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T13:03:29.551Z",
+  "updatedAt": "2026-12-03T17:14:18.313Z",
   "status": "ok",
   "items": [
     {
+      "id": "295fb5e790c564",
+      "title": "    SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers\n",
+      "titleZh": "【法規｜英文原題待人工校訂】    SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers\n",
+      "source": "U.S. SEC",
+      "publishedAt": "2026-12-02T18:15:00.000Z",
+      "category": "法規",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers"
+    },
+    {
+      "id": "745295c303005d",
+      "title": "聚恆科技股份有限公司上市股票自本(115)年12月3日起得為融資融券交易",
+      "titleZh": "聚恆科技股份有限公司上市股票自本(115)年12月3日起得為融資融券交易",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-02T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a23607c1d406c8"
+    },
+    {
       "id": "c13e3cc7aeff6c",
-      "title": "    SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations\n",
-      "titleZh": "【法規｜英文原題待人工校訂】    SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations\n",
+      "title": "  SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations\n",
+      "titleZh": "【法規｜英文原題待人工校訂】  SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations\n",
       "source": "U.S. SEC",
       "publishedAt": "2026-12-01T21:00:52.000Z",
       "category": "法規",
@@ -103,15 +121,6 @@
       "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a21c5311880644"
     },
     {
-      "id": "89c1a854240552",
-      "title": "證交所攜手台經院與資策會推出臺灣創新板(tib-創)半導體、汽車工業及生技醫療產業之洞察報告",
-      "titleZh": "證交所攜手台經院與資策會推出臺灣創新板(tib-創)半導體、汽車工業及生技醫療產業之洞察報告",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-11-27T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a21c16a7e30633"
-    },
-    {
       "id": "f0784a636c3b35",
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "titleZh": "【央行｜英文原題待人工校訂】Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -173,15 +182,6 @@
       "publishedAt": "2026-11-20T15:00:00.000Z",
       "category": "央行",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm"
-    },
-    {
-      "id": "8cf63b9f3cc161",
-      "title": "  SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief\n",
-      "titleZh": "【法規｜英文原題待人工校訂】  SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief\n",
-      "source": "U.S. SEC",
-      "publishedAt": "2026-11-20T14:28:28.000Z",
-      "category": "法規",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering"
     }
   ]
 }
