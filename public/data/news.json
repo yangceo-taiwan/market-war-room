@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T17:14:18.313Z",
+  "updatedAt": "2026-12-04T13:25:08.082Z",
   "status": "ok",
   "items": [
+    {
+      "id": "6b1a11165014e4",
+      "title": "證交所前進新加坡成果豐碩 深化全球資本鏈結",
+      "titleZh": "證交所前進新加坡成果豐碩 深化全球資本鏈結",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-03T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a23b0ad6da06d8"
+    },
     {
       "id": "295fb5e790c564",
       "title": "    SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers\n",
@@ -110,15 +119,6 @@
       "publishedAt": "2026-11-27T05:30:00.000Z",
       "category": "台股",
       "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a21c64c77f0648"
-    },
-    {
-      "id": "495e65c1719845",
-      "title": "本週發行量加權股價指數漲幅約為9.09%，上市股票總市值達128.80兆元",
-      "titleZh": "本週發行量加權股價指數漲幅約為9.09%，上市股票總市值達128.80兆元",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-11-27T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a21c5311880644"
     },
     {
       "id": "f0784a636c3b35",
