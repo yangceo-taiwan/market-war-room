@@ -1,8 +1,53 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T13:25:08.082Z",
+  "updatedAt": "2026-12-04T22:27:19.614Z",
   "status": "ok",
   "items": [
+    {
+      "id": "5c685d9e5389a8",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve Board announces approval of application by First Bancorp",
+      "source": "Federal Reserve",
+      "publishedAt": "2026-12-04T21:30:00.000Z",
+      "category": "央行",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+    },
+    {
+      "id": "af8357d81de8bb",
+      "title": "    SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications\n",
+      "titleZh": "【法規｜英文原題待人工校訂】    SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications\n",
+      "source": "U.S. SEC",
+      "publishedAt": "2026-12-04T13:55:00.000Z",
+      "category": "法規",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
+    },
+    {
+      "id": "9db9eafff63dc9",
+      "title": "  SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud\n",
+      "titleZh": "【法規｜英文原題待人工校訂】  SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud\n",
+      "source": "U.S. SEC",
+      "publishedAt": "2026-12-04T11:47:02.000Z",
+      "category": "法規",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud"
+    },
+    {
+      "id": "941de13b3661a2",
+      "title": "證券商負責人業務座談會圓滿成功，證交所攜手證券商共創資本市場新局",
+      "titleZh": "證券商負責人業務座談會圓滿成功，證交所攜手證券商共創資本市場新局",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-04T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a240b5830306e7"
+    },
+    {
+      "id": "82d713ae855858",
+      "title": "本週發行量加權股價指數漲幅約為4.21%，上市股票總市值達134.26兆元",
+      "titleZh": "本週發行量加權股價指數漲幅約為4.21%，上市股票總市值達134.26兆元",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-04T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a2402c585106e2"
+    },
     {
       "id": "6b1a11165014e4",
       "title": "證交所前進新加坡成果豐碩 深化全球資本鏈結",
@@ -14,8 +59,8 @@
     },
     {
       "id": "295fb5e790c564",
-      "title": "    SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers\n",
-      "titleZh": "【法規｜英文原題待人工校訂】    SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers\n",
+      "title": "  SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers\n",
+      "titleZh": "【法規｜英文原題待人工校訂】  SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers\n",
       "source": "U.S. SEC",
       "publishedAt": "2026-12-02T18:15:00.000Z",
       "category": "法規",
@@ -103,24 +148,6 @@
       "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a22a7b91d30661"
     },
     {
-      "id": "297c09f28ba2be",
-      "title": "貝萊德投信募集發行之貝萊德iShares安碩世界黃金礦業ETF傘型證券投資信託基金之貝萊德iShares安碩世界黃金ETF及貝萊德iShares安碩世界礦業ETF，自115年12月1日起掛牌上市，並得辦理融資融券。",
-      "titleZh": "貝萊德投信募集發行之貝萊德iShares安碩世界黃金礦業ETF傘型證券投資信託基金之貝萊德iShares安碩世界黃金ETF及貝萊德iShares安碩世界礦業ETF，自115年12月1日起掛牌上市，並得辦理融資融券。",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-11-27T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a21c6d8346064c"
-    },
-    {
-      "id": "d643a5799adf38",
-      "title": "證交所舉辦「員工獎酬與激勵策略高峰座談會」 助上市公司善用多元工具、強化長期競爭力",
-      "titleZh": "證交所舉辦「員工獎酬與激勵策略高峰座談會」 助上市公司善用多元工具、強化長期競爭力",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-11-27T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a21c64c77f0648"
-    },
-    {
       "id": "f0784a636c3b35",
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "titleZh": "【央行｜英文原題待人工校訂】Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -155,33 +182,6 @@
       "publishedAt": "2026-11-24T19:00:00.000Z",
       "category": "央行",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
-    },
-    {
-      "id": "137217fbade893",
-      "title": "Federal Reserve announces College Fed Challenge winners",
-      "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve announces College Fed Challenge winners",
-      "source": "Federal Reserve",
-      "publishedAt": "2026-11-20T21:15:00.000Z",
-      "category": "央行",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm"
-    },
-    {
-      "id": "31dfa678a4d112",
-      "title": "  SEC Issues Proposal to Restructure the Consolidated Audit Trail\n",
-      "titleZh": "【法規｜英文原題待人工校訂】  SEC Issues Proposal to Restructure the Consolidated Audit Trail\n",
-      "source": "U.S. SEC",
-      "publishedAt": "2026-11-20T18:03:24.000Z",
-      "category": "法規",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-117-sec-issues-proposal-restructure-consolidated-audit-trail"
-    },
-    {
-      "id": "62496b2db1339c",
-      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-      "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
-      "source": "Federal Reserve",
-      "publishedAt": "2026-11-20T15:00:00.000Z",
-      "category": "央行",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm"
     }
   ]
 }
