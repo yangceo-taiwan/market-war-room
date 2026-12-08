@@ -1,8 +1,62 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T07:55:45.324Z",
+  "updatedAt": "2026-12-08T04:17:56.435Z",
   "status": "ok",
   "items": [
+    {
+      "id": "dfee031c8b38dc",
+      "title": "    SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme\n",
+      "titleZh": "【法規｜英文原題待人工校訂】    SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme\n",
+      "source": "U.S. SEC",
+      "publishedAt": "2026-12-07T17:58:00.000Z",
+      "category": "法規",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme"
+    },
+    {
+      "id": "0d9496c758b29f",
+      "title": "  SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors\n",
+      "titleZh": "【法規｜英文原題待人工校訂】  SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors\n",
+      "source": "U.S. SEC",
+      "publishedAt": "2026-12-07T17:09:00.000Z",
+      "category": "法規",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently"
+    },
+    {
+      "id": "afa1c18ccddc63",
+      "title": "「推動企業採用Inline XBRL 申報財務報告宣導會」圓滿結束，深化財務報導及永續資訊數位化",
+      "titleZh": "「推動企業採用Inline XBRL 申報財務報告宣導會」圓滿結束，深化財務報導及永續資訊數位化",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-07T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a2500d4334072f"
+    },
+    {
+      "id": "d2efb5a3463b29",
+      "title": "2026年11月集中市場相關數據",
+      "titleZh": "2026年11月集中市場相關數據",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-07T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a24ff85ffa072b"
+    },
+    {
+      "id": "4cd2cf20a2ca3a",
+      "title": "摩根投信募集發行之摩根收益傘型證券投資信託基金之摩根日本鑫收益主動式ETF及摩根歐洲鑫收益主動式ETF，自115年12月9日起掛牌上市，並得辦理融資融券",
+      "titleZh": "摩根投信募集發行之摩根收益傘型證券投資信託基金之摩根日本鑫收益主動式ETF及摩根歐洲鑫收益主動式ETF，自115年12月9日起掛牌上市，並得辦理融資融券",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-07T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a24fdd6c640727"
+    },
+    {
+      "id": "76c77e9993a8c4",
+      "title": "上週外資在集中市場買超289.07億元，買超國泰金8.70萬張最多，另賣超第一金22.71萬張最多",
+      "titleZh": "上週外資在集中市場買超289.07億元，買超國泰金8.70萬張最多，另賣超第一金22.71萬張最多",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-07T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a24f2424ae0712"
+    },
     {
       "id": "5c685d9e5389a8",
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -14,8 +68,8 @@
     },
     {
       "id": "af8357d81de8bb",
-      "title": "    SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications\n",
-      "titleZh": "【法規｜英文原題待人工校訂】    SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications\n",
+      "title": "  SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications\n",
+      "titleZh": "【法規｜英文原題待人工校訂】  SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications\n",
       "source": "U.S. SEC",
       "publishedAt": "2026-12-04T13:55:00.000Z",
       "category": "法規",
@@ -112,42 +166,6 @@
       "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a22fb5f23506a3"
     },
     {
-      "id": "9cb37f2d294e3b",
-      "title": "臺灣證券交易所針對裕慶金屬股份有限公司（裕慶-KY，證券代號： 6957）違反重大訊息規定，處以新臺幣3萬元之違約金",
-      "titleZh": "臺灣證券交易所針對裕慶金屬股份有限公司（裕慶-KY，證券代號： 6957）違反重大訊息規定，處以新臺幣3萬元之違約金",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-11-30T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a22bf154ab0691"
-    },
-    {
-      "id": "65d4cb4d879d71",
-      "title": "ETF配息、不配息各有千秋！解析市場趨勢與收益分配機制",
-      "titleZh": "ETF配息、不配息各有千秋！解析市場趨勢與收益分配機制",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-11-30T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a22be812f3068d"
-    },
-    {
-      "id": "ea7ac6403a9417",
-      "title": "鋐寶科技股份有限公司(鋐寶科技，公司代號：6674)因進行股份轉換，其有價證券自115年12月23日起停止買賣，並於115年12月31日起終止上市",
-      "titleZh": "鋐寶科技股份有限公司(鋐寶科技，公司代號：6674)因進行股份轉換，其有價證券自115年12月23日起停止買賣，並於115年12月31日起終止上市",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-11-30T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a22bc295db0669"
-    },
-    {
-      "id": "c2cacaf351bd0b",
-      "title": "上週外資在集中市場賣超2,818.02億元，賣超永豐金15.66萬張最多，另買超國泰金7.02萬張最多",
-      "titleZh": "上週外資在集中市場賣超2,818.02億元，賣超永豐金15.66萬張最多，另買超國泰金7.02萬張最多",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-11-30T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a22a7b91d30661"
-    },
-    {
       "id": "f0784a636c3b35",
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "titleZh": "【央行｜英文原題待人工校訂】Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-11-25T20:00:00.000Z",
       "category": "央行",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
-    },
-    {
-      "id": "d7ab0029cc21de",
-      "title": "  SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting\n",
-      "titleZh": "【法規｜英文原題待人工校訂】  SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting\n",
-      "source": "U.S. SEC",
-      "publishedAt": "2026-11-25T14:10:24.000Z",
-      "category": "法規",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting"
-    },
-    {
-      "id": "04af64fc022b29",
-      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "titleZh": "【央行｜英文原題待人工校訂】Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "source": "Federal Reserve",
-      "publishedAt": "2026-11-24T19:00:00.000Z",
-      "category": "央行",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm"
     }
   ]
 }
