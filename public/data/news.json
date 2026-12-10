@@ -1,8 +1,71 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T17:50:50.044Z",
+  "updatedAt": "2026-12-10T14:19:55.409Z",
   "status": "ok",
   "items": [
+    {
+      "id": "7d236629684d16",
+      "title": "Federal Reserve issues FOMC statement",
+      "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "publishedAt": "2026-12-09T19:00:00.000Z",
+      "category": "央行",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+    },
+    {
+      "id": "df5e436ca74d4a",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting ",
+      "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting ",
+      "source": "Federal Reserve",
+      "publishedAt": "2026-12-09T19:00:00.000Z",
+      "category": "央行",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+    },
+    {
+      "id": "f6d8909d00d900",
+      "title": "臺灣證券交易所榮獲115年國家永續發展獎",
+      "titleZh": "臺灣證券交易所榮獲115年國家永續發展獎",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-09T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a25a7b01d20016"
+    },
+    {
+      "id": "61691c6e37ad2e",
+      "title": "115年12月10日除息影響加權股價指數",
+      "titleZh": "115年12月10日除息影響加權股價指數",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-09T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a25a2332e3000d"
+    },
+    {
+      "id": "794e75716d3192",
+      "title": "貝爾威勒(證券代號：7861)等六檔證券採競價拍賣方式辦理承銷，於12月9日順利完成",
+      "titleZh": "貝爾威勒(證券代號：7861)等六檔證券採競價拍賣方式辦理承銷，於12月9日順利完成",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-09T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a259da405a0005"
+    },
+    {
+      "id": "bbe3a0a4131d5f",
+      "title": "證交所持續推動2026年「地球特攻隊」永續行動 「綠林復甦日」共植未來　攜手種下200棵臺灣原生流蘇樹",
+      "titleZh": "證交所持續推動2026年「地球特攻隊」永續行動 「綠林復甦日」共植未來　攜手種下200棵臺灣原生流蘇樹",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-09T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a2590c61e1075f"
+    },
+    {
+      "id": "b1a7f255410389",
+      "title": "116年股東會事前登記之「單一憑證IC卡設定作業」，提醒上市公司自115年12月14日起於時限內完成相關設定",
+      "titleZh": "116年股東會事前登記之「單一憑證IC卡設定作業」，提醒上市公司自115年12月14日起於時限內完成相關設定",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-09T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a258e1efd3075b"
+    },
     {
       "id": "eb73433af6acc7",
       "title": "    SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets\n",
@@ -85,33 +148,6 @@
       "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a2500d4334072f"
     },
     {
-      "id": "d2efb5a3463b29",
-      "title": "2026年11月集中市場相關數據",
-      "titleZh": "2026年11月集中市場相關數據",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-07T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a24ff85ffa072b"
-    },
-    {
-      "id": "4cd2cf20a2ca3a",
-      "title": "摩根投信募集發行之摩根收益傘型證券投資信託基金之摩根日本鑫收益主動式ETF及摩根歐洲鑫收益主動式ETF，自115年12月9日起掛牌上市，並得辦理融資融券",
-      "titleZh": "摩根投信募集發行之摩根收益傘型證券投資信託基金之摩根日本鑫收益主動式ETF及摩根歐洲鑫收益主動式ETF，自115年12月9日起掛牌上市，並得辦理融資融券",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-07T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a24fdd6c640727"
-    },
-    {
-      "id": "76c77e9993a8c4",
-      "title": "上週外資在集中市場買超289.07億元，買超國泰金8.70萬張最多，另賣超第一金22.71萬張最多",
-      "titleZh": "上週外資在集中市場買超289.07億元，買超國泰金8.70萬張最多，另賣超第一金22.71萬張最多",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-07T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a24f2424ae0712"
-    },
-    {
       "id": "5c685d9e5389a8",
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve Board announces approval of application by First Bancorp",
@@ -139,24 +175,6 @@
       "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud"
     },
     {
-      "id": "941de13b3661a2",
-      "title": "證券商負責人業務座談會圓滿成功，證交所攜手證券商共創資本市場新局",
-      "titleZh": "證券商負責人業務座談會圓滿成功，證交所攜手證券商共創資本市場新局",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-04T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a240b5830306e7"
-    },
-    {
-      "id": "82d713ae855858",
-      "title": "本週發行量加權股價指數漲幅約為4.21%，上市股票總市值達134.26兆元",
-      "titleZh": "本週發行量加權股價指數漲幅約為4.21%，上市股票總市值達134.26兆元",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-04T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a2402c585106e2"
-    },
-    {
       "id": "cbcaa1ffd1177a",
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-01T21:00:00.000Z",
       "category": "央行",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
-    },
-    {
-      "id": "f0784a636c3b35",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "titleZh": "【央行｜英文原題待人工校訂】Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "source": "Federal Reserve",
-      "publishedAt": "2026-11-25T20:00:00.000Z",
-      "category": "央行",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
-    },
-    {
-      "id": "7486b0f51365d6",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "titleZh": "【央行｜英文原題待人工校訂】Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "source": "Federal Reserve",
-      "publishedAt": "2026-11-25T20:00:00.000Z",
-      "category": "央行",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
     }
   ]
 }
