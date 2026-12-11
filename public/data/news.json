@@ -1,8 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T14:19:55.409Z",
+  "updatedAt": "2026-12-11T07:34:50.009Z",
   "status": "ok",
   "items": [
+    {
+      "id": "9e93363e538c49",
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "titleZh": "【央行｜英文原題待人工校訂】Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source": "Federal Reserve",
+      "publishedAt": "2026-12-10T16:45:00.000Z",
+      "category": "央行",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
+    },
+    {
+      "id": "2dfd4f648525da",
+      "title": "    SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants\n",
+      "titleZh": "【法規｜英文原題待人工校訂】    SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants\n",
+      "source": "U.S. SEC",
+      "publishedAt": "2026-12-10T14:57:00.000Z",
+      "category": "法規",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
+    },
+    {
+      "id": "5992cc47e42457",
+      "title": "當舞蹈遇上科技「黃翊工作室＋」打破藝術想像 創新開啟未來無限可能 證交所「創新板」與文總攜手推出《創新辦桌》第5集",
+      "titleZh": "當舞蹈遇上科技「黃翊工作室＋」打破藝術想像 創新開啟未來無限可能 證交所「創新板」與文總攜手推出《創新辦桌》第5集",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-10T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a25a0779230009"
+    },
     {
       "id": "7d236629684d16",
       "title": "Federal Reserve issues FOMC statement",
@@ -68,8 +95,8 @@
     },
     {
       "id": "eb73433af6acc7",
-      "title": "    SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets\n",
-      "titleZh": "【法規｜英文原題待人工校訂】    SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets\n",
+      "title": "  SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets\n",
+      "titleZh": "【法規｜英文原題待人工校訂】  SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets\n",
       "source": "U.S. SEC",
       "publishedAt": "2026-12-08T14:06:33.000Z",
       "category": "法規",
@@ -139,15 +166,6 @@
       "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently"
     },
     {
-      "id": "afa1c18ccddc63",
-      "title": "「推動企業採用Inline XBRL 申報財務報告宣導會」圓滿結束，深化財務報導及永續資訊數位化",
-      "titleZh": "「推動企業採用Inline XBRL 申報財務報告宣導會」圓滿結束，深化財務報導及永續資訊數位化",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-07T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a2500d4334072f"
-    },
-    {
       "id": "5c685d9e5389a8",
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve Board announces approval of application by First Bancorp",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-04T13:55:00.000Z",
       "category": "法規",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications"
-    },
-    {
-      "id": "9db9eafff63dc9",
-      "title": "  SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud\n",
-      "titleZh": "【法規｜英文原題待人工校訂】  SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud\n",
-      "source": "U.S. SEC",
-      "publishedAt": "2026-12-04T11:47:02.000Z",
-      "category": "法規",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud"
-    },
-    {
-      "id": "cbcaa1ffd1177a",
-      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
-      "source": "Federal Reserve",
-      "publishedAt": "2026-12-01T21:00:00.000Z",
-      "category": "央行",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
     }
   ]
 }
