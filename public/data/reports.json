@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T07:38:46.655Z",
+  "updatedAt": "2026-12-13T05:55:45.486Z",
   "reports": [
+    {
+      "date": "2026-12-13",
+      "session": "noon",
+      "generatedAt": "2026-12-13T05:55:45.486Z",
+      "temperature": {
+        "score": 47,
+        "label": "偏保守",
+        "lamp": "orange"
+      },
+      "dailyTrend": "mixed",
+      "conclusion": "訊號轉弱，優先控制曝險與事件風險。",
+      "verification": null
+    },
     {
       "date": "2026-12-12",
       "session": "noon",
@@ -3496,19 +3509,6 @@
         "lamp": "yellow"
       },
       "dailyTrend": "mixed",
-      "conclusion": "訊號中性偏穩，適合觀察確認而非追逐單一題材。",
-      "verification": null
-    },
-    {
-      "date": "2026-08-05",
-      "session": "noon",
-      "generatedAt": "2026-08-05T06:39:06.100Z",
-      "temperature": {
-        "score": 63,
-        "label": "中性偏穩",
-        "lamp": "yellow"
-      },
-      "dailyTrend": "bull",
       "conclusion": "訊號中性偏穩，適合觀察確認而非追逐單一題材。",
       "verification": null
     }
