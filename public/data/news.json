@@ -1,12 +1,57 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T05:37:36.592Z",
+  "updatedAt": "2026-12-15T11:58:14.589Z",
   "status": "ok",
   "items": [
     {
+      "id": "2d2a14fdf71b02",
+      "title": "    SEC Approves 2027 PCAOB Budget and Accounting Support Fee\n",
+      "titleZh": "【法規｜英文原題待人工校訂】    SEC Approves 2027 PCAOB Budget and Accounting Support Fee\n",
+      "source": "U.S. SEC",
+      "publishedAt": "2026-12-14T16:45:00.000Z",
+      "category": "法規",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
+    },
+    {
+      "id": "1f9b472615820d",
+      "title": "臺灣證券交易所針對三集瑞科技國際集團股份有限公司（三集瑞-KY，證券代號: 6862）違反重大訊息規定，處以新臺幣3萬元之違約金",
+      "titleZh": "臺灣證券交易所針對三集瑞科技國際集團股份有限公司（三集瑞-KY，證券代號: 6862）違反重大訊息規定，處以新臺幣3萬元之違約金",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-14T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2742feda1000e"
+    },
+    {
+      "id": "ca2dc8fdb2602b",
+      "title": "台寶生醫(股)公司於115年12月14日送件申請股票於臺灣創新板(tib-創)上市",
+      "titleZh": "台寶生醫(股)公司於115年12月14日送件申請股票於臺灣創新板(tib-創)上市",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-14T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2742ce915000a"
+    },
+    {
+      "id": "64312c4b5f9f79",
+      "title": "證交所聯手國發會SIT前進韓國COMEUP，鏈結國際新創生態系拓展臺灣創新板國際能見度",
+      "titleZh": "證交所聯手國發會SIT前進韓國COMEUP，鏈結國際新創生態系拓展臺灣創新板國際能見度",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-14T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2742726360006"
+    },
+    {
+      "id": "8762ca5f42eecf",
+      "title": "上週外資在集中市場賣超1,298.69億元，賣超台新新光金4.99萬張最多，另買超台塑2.68萬張最多",
+      "titleZh": "上週外資在集中市場賣超1,298.69億元，賣超台新新光金4.99萬張最多，另買超台塑2.68萬張最多",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-14T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a27274e0b90042"
+    },
+    {
       "id": "642ff535958a34",
-      "title": "    SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions\n",
-      "titleZh": "【法規｜英文原題待人工校訂】    SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions\n",
+      "title": "  SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions\n",
+      "titleZh": "【法規｜英文原題待人工校訂】  SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions\n",
       "source": "U.S. SEC",
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "category": "法規",
@@ -137,51 +182,6 @@
       "publishedAt": "2026-12-09T05:30:00.000Z",
       "category": "台股",
       "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a25a2332e3000d"
-    },
-    {
-      "id": "794e75716d3192",
-      "title": "貝爾威勒(證券代號：7861)等六檔證券採競價拍賣方式辦理承銷，於12月9日順利完成",
-      "titleZh": "貝爾威勒(證券代號：7861)等六檔證券採競價拍賣方式辦理承銷，於12月9日順利完成",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-09T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a259da405a0005"
-    },
-    {
-      "id": "bbe3a0a4131d5f",
-      "title": "證交所持續推動2026年「地球特攻隊」永續行動 「綠林復甦日」共植未來　攜手種下200棵臺灣原生流蘇樹",
-      "titleZh": "證交所持續推動2026年「地球特攻隊」永續行動 「綠林復甦日」共植未來　攜手種下200棵臺灣原生流蘇樹",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-09T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a2590c61e1075f"
-    },
-    {
-      "id": "b1a7f255410389",
-      "title": "116年股東會事前登記之「單一憑證IC卡設定作業」，提醒上市公司自115年12月14日起於時限內完成相關設定",
-      "titleZh": "116年股東會事前登記之「單一憑證IC卡設定作業」，提醒上市公司自115年12月14日起於時限內完成相關設定",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-09T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a258e1efd3075b"
-    },
-    {
-      "id": "eb73433af6acc7",
-      "title": "  SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets\n",
-      "titleZh": "【法規｜英文原題待人工校訂】  SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets\n",
-      "source": "U.S. SEC",
-      "publishedAt": "2026-12-08T14:06:33.000Z",
-      "category": "法規",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
-    },
-    {
-      "id": "a8134c8fc0a11f",
-      "title": "佳醫創照健康(股)公司於115年12月8日送件申請股票於臺灣創新板(tib-創)上市",
-      "titleZh": "佳醫創照健康(股)公司於115年12月8日送件申請股票於臺灣創新板(tib-創)上市",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-08T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a19afd9c01a255494b990757"
     }
   ]
 }
