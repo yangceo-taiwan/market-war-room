@@ -1,12 +1,39 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T11:58:14.589Z",
+  "updatedAt": "2026-12-16T07:22:02.786Z",
   "status": "ok",
   "items": [
     {
+      "id": "b18c5060bc1848",
+      "title": "    SEC Hosts Examinations Summit With CFTC, FINRA and NFA\n",
+      "titleZh": "【法規｜英文原題待人工校訂】    SEC Hosts Examinations Summit With CFTC, FINRA and NFA\n",
+      "source": "U.S. SEC",
+      "publishedAt": "2026-12-15T18:00:14.000Z",
+      "category": "法規",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"
+    },
+    {
+      "id": "d6dbb48e7745ab",
+      "title": "裕慶金屬股份有限公司(公司簡稱：裕慶-KY，公司代號：6957)上市普通股暨以其為標的之上市認購(售)權證自115年12月16日起暫停交易",
+      "titleZh": "裕慶金屬股份有限公司(公司簡稱：裕慶-KY，公司代號：6957)上市普通股暨以其為標的之上市認購(售)權證自115年12月16日起暫停交易",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-15T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2793ca5c3001a"
+    },
+    {
+      "id": "7a788a7cb5437d",
+      "title": "宏碁遊戲股份有限公司上市股票自本（115）年 12 月 16 日起得為融資融券交易",
+      "titleZh": "宏碁遊戲股份有限公司上市股票自本（115）年 12 月 16 日起得為融資融券交易",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-15T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a278ff7da40016"
+    },
+    {
       "id": "2d2a14fdf71b02",
-      "title": "    SEC Approves 2027 PCAOB Budget and Accounting Support Fee\n",
-      "titleZh": "【法規｜英文原題待人工校訂】    SEC Approves 2027 PCAOB Budget and Accounting Support Fee\n",
+      "title": "  SEC Approves 2027 PCAOB Budget and Accounting Support Fee\n",
+      "titleZh": "【法規｜英文原題待人工校訂】  SEC Approves 2027 PCAOB Budget and Accounting Support Fee\n",
       "source": "U.S. SEC",
       "publishedAt": "2026-12-14T16:45:00.000Z",
       "category": "法規",
@@ -130,15 +157,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
     },
     {
-      "id": "2dfd4f648525da",
-      "title": "  SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants\n",
-      "titleZh": "【法規｜英文原題待人工校訂】  SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants\n",
-      "source": "U.S. SEC",
-      "publishedAt": "2026-12-10T14:57:00.000Z",
-      "category": "法規",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel"
-    },
-    {
       "id": "5992cc47e42457",
       "title": "當舞蹈遇上科技「黃翊工作室＋」打破藝術想像 創新開啟未來無限可能 證交所「創新板」與文總攜手推出《創新辦桌》第5集",
       "titleZh": "當舞蹈遇上科技「黃翊工作室＋」打破藝術想像 創新開啟未來無限可能 證交所「創新板」與文總攜手推出《創新辦桌》第5集",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-09T19:00:00.000Z",
       "category": "央行",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
-    },
-    {
-      "id": "f6d8909d00d900",
-      "title": "臺灣證券交易所榮獲115年國家永續發展獎",
-      "titleZh": "臺灣證券交易所榮獲115年國家永續發展獎",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-09T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a25a7b01d20016"
-    },
-    {
-      "id": "61691c6e37ad2e",
-      "title": "115年12月10日除息影響加權股價指數",
-      "titleZh": "115年12月10日除息影響加權股價指數",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-09T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a25a2332e3000d"
     }
   ]
 }
