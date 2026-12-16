@@ -1,12 +1,48 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T07:22:02.786Z",
+  "updatedAt": "2026-12-16T22:36:27.699Z",
   "status": "ok",
   "items": [
     {
+      "id": "5576d54b5e25b8",
+      "title": "    SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election\n",
+      "titleZh": "【法規｜英文原題待人工校訂】    SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election\n",
+      "source": "U.S. SEC",
+      "publishedAt": "2026-12-16T14:30:24.000Z",
+      "category": "法規",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
+    },
+    {
+      "id": "c7ab961d34491b",
+      "title": "裕慶金屬股份有限公司（公司簡稱：裕慶-KY，公司代號：6957）上市普通股暨以其為標的之上市認購（售）權證自115年12月17日起恢復交易",
+      "titleZh": "裕慶金屬股份有限公司（公司簡稱：裕慶-KY，公司代號：6957）上市普通股暨以其為標的之上市認購（售）權證自115年12月17日起恢復交易",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-16T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a27e731f8e004c"
+    },
+    {
+      "id": "ed9445c658afc1",
+      "title": "證交所「員工獎酬與激勵策略高峰座談會」圓滿落幕　助上市公司精進獎酬制度、厚植企業競爭力",
+      "titleZh": "證交所「員工獎酬與激勵策略高峰座談會」圓滿落幕　助上市公司精進獎酬制度、厚植企業競爭力",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-16T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a27e5e4d320045"
+    },
+    {
+      "id": "6d288b1424e1a4",
+      "title": "耐特科技材料股份有限公司股票自115年12月17日開始上市買賣",
+      "titleZh": "耐特科技材料股份有限公司股票自115年12月17日開始上市買賣",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-16T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a27e1f9a100037"
+    },
+    {
       "id": "b18c5060bc1848",
-      "title": "    SEC Hosts Examinations Summit With CFTC, FINRA and NFA\n",
-      "titleZh": "【法規｜英文原題待人工校訂】    SEC Hosts Examinations Summit With CFTC, FINRA and NFA\n",
+      "title": "  SEC Hosts Examinations Summit With CFTC, FINRA and NFA\n",
+      "titleZh": "【法規｜英文原題待人工校訂】  SEC Hosts Examinations Summit With CFTC, FINRA and NFA\n",
       "source": "U.S. SEC",
       "publishedAt": "2026-12-15T18:00:14.000Z",
       "category": "法規",
@@ -112,15 +148,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
     },
     {
-      "id": "7541aff91f9ba4",
-      "title": "  SEC Publishes Staff Report on Capital-Raising Dynamics\n",
-      "titleZh": "【法規｜英文原題待人工校訂】  SEC Publishes Staff Report on Capital-Raising Dynamics\n",
-      "source": "U.S. SEC",
-      "publishedAt": "2026-12-11T15:20:46.000Z",
-      "category": "法規",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics"
-    },
-    {
       "id": "519ef2f31bdc00",
       "title": "本週發行量加權股價指數跌幅約為10.13%，上市股票總市值達120.70兆元",
       "titleZh": "本週發行量加權股價指數跌幅約為10.13%，上市股票總市值達120.70兆元",
@@ -130,24 +157,6 @@
       "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a2648d6b7c003d"
     },
     {
-      "id": "a9aa902ce77fda",
-      "title": "禾碩康-KY(證券代號：7874)採競價拍賣方式辦理承銷，於12月11日順利完成",
-      "titleZh": "禾碩康-KY(證券代號：7874)採競價拍賣方式辦理承銷，於12月11日順利完成",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-11T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a26408b7b60039"
-    },
-    {
-      "id": "2b1789c738a15a",
-      "title": "全體上市公司(不含金融保險業)115年11月份當月營收較114年同期成長51.98％，累計營業收入較114年同期成長41.11％",
-      "titleZh": "全體上市公司(不含金融保險業)115年11月份當月營收較114年同期成長51.98％，累計營業收入較114年同期成長41.11％",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-11T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a263fec1160030"
-    },
-    {
       "id": "9e93363e538c49",
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
       "titleZh": "【央行｜英文原題待人工校訂】Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
@@ -155,15 +164,6 @@
       "publishedAt": "2026-12-10T16:45:00.000Z",
       "category": "央行",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
-    },
-    {
-      "id": "5992cc47e42457",
-      "title": "當舞蹈遇上科技「黃翊工作室＋」打破藝術想像 創新開啟未來無限可能 證交所「創新板」與文總攜手推出《創新辦桌》第5集",
-      "titleZh": "當舞蹈遇上科技「黃翊工作室＋」打破藝術想像 創新開啟未來無限可能 證交所「創新板」與文總攜手推出《創新辦桌》第5集",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-10T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a25a0779230009"
     },
     {
       "id": "7d236629684d16",
