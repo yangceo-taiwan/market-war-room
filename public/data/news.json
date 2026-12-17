@@ -1,8 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T05:41:58.715Z",
+  "updatedAt": "2026-12-17T19:41:33.249Z",
   "status": "ok",
   "items": [
+    {
+      "id": "657db3d308b5e1",
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "source": "Federal Reserve",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "category": "央行",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm"
+    },
+    {
+      "id": "8bfcff3c685839",
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "source": "Federal Reserve",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "category": "央行",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+    },
     {
       "id": "5576d54b5e25b8",
       "title": "    SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election\n",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-10T16:45:00.000Z",
       "category": "央行",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
-    },
-    {
-      "id": "7d236629684d16",
-      "title": "Federal Reserve issues FOMC statement",
-      "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve issues FOMC statement",
-      "source": "Federal Reserve",
-      "publishedAt": "2026-12-09T19:00:00.000Z",
-      "category": "央行",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
-    },
-    {
-      "id": "df5e436ca74d4a",
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting ",
-      "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting ",
-      "source": "Federal Reserve",
-      "publishedAt": "2026-12-09T19:00:00.000Z",
-      "category": "央行",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
     }
   ]
 }
