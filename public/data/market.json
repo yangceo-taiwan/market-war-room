@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "updatedAt": "2026-12-16T22:36:27.699Z",
+  "updatedAt": "2026-12-17T05:41:58.715Z",
   "timezone": "Asia/Taipei",
-  "session": "morning",
+  "session": "noon",
   "dailyTrend": "bull",
   "hourlyTrend": "mixed",
   "temperature": {
@@ -42,9 +42,9 @@
       "id": "nasdaq",
       "name": "Nasdaq",
       "symbol": "NDX",
-      "value": 23448.498046875,
-      "change": 342.068359375,
-      "changePercent": 1.4804033509341792,
+      "value": 23448.5,
+      "change": 342.0703125,
+      "changePercent": 1.4804118036680132,
       "unit": "點",
       "direction": "bull",
       "asOf": "2026-12-16T14:30:00.000Z",
@@ -99,7 +99,7 @@
       "changePercent": null,
       "unit": "比率",
       "direction": "mixed",
-      "asOf": "2026-12-16T22:36:27.699Z",
+      "asOf": "2026-12-17T05:41:58.715Z",
       "sourceId": "cboe",
       "status": "ok"
     },
@@ -107,12 +107,12 @@
       "id": "usdtwd",
       "name": "美元／台幣",
       "symbol": "USD/TWD",
-      "value": 33.073001861572266,
-      "change": 0.018402099609375,
-      "changePercent": 0.055671827043420906,
+      "value": 33.05799865722656,
+      "change": -0.045902252197265625,
+      "changePercent": -0.1386611575562034,
       "unit": "匯率",
-      "direction": "bull",
-      "asOf": "2026-12-16T00:00:00.000Z",
+      "direction": "bear",
+      "asOf": "2026-12-17T00:00:00.000Z",
       "sourceId": "yahoo",
       "status": "ok"
     },
@@ -145,22 +145,22 @@
   ],
   "sources": [
     {
-      "id": "yahoo",
-      "name": "Yahoo Finance 公開圖表端點",
-      "url": "https://finance.yahoo.com/",
-      "status": "ok",
-      "asOf": "2026-12-16T14:30:00.000Z",
-      "lastAttempt": "2026-12-16T22:36:27.699Z",
-      "message": "5/5 個市場系列更新成功；非官方 API、無 SLA"
-    },
-    {
       "id": "fred",
       "name": "FRED（聖路易聯邦準備銀行）",
       "url": "https://fred.stlouisfed.org/",
       "status": "ok",
       "asOf": "2026-12-15T22:00:00.000Z",
-      "lastAttempt": "2026-12-16T22:36:27.699Z",
+      "lastAttempt": "2026-12-17T05:41:58.715Z",
       "message": "3/3 個系列更新成功"
+    },
+    {
+      "id": "yahoo",
+      "name": "Yahoo Finance 公開圖表端點",
+      "url": "https://finance.yahoo.com/",
+      "status": "ok",
+      "asOf": "2026-12-17T00:00:00.000Z",
+      "lastAttempt": "2026-12-17T05:41:58.715Z",
+      "message": "5/5 個市場系列更新成功；非官方 API、無 SLA"
     },
     {
       "id": "twse",
@@ -168,23 +168,23 @@
       "url": "https://openapi.twse.com.tw/v1/indicesReport/MI_5MINS_HIST",
       "status": "ok",
       "asOf": "2026-12-16T05:30:00.000Z",
-      "lastAttempt": "2026-12-16T22:36:27.699Z"
+      "lastAttempt": "2026-12-17T05:41:58.715Z"
     },
     {
       "id": "cboe",
       "name": "Cboe Daily Market Statistics",
       "url": "https://www.cboe.com/us/options/market_statistics/daily/",
       "status": "ok",
-      "asOf": "2026-12-16T22:36:27.699Z",
-      "lastAttempt": "2026-12-16T22:36:27.699Z"
+      "asOf": "2026-12-17T05:41:58.715Z",
+      "lastAttempt": "2026-12-17T05:41:58.715Z"
     },
     {
       "id": "feeds",
       "name": "官方新聞 RSS / OpenAPI",
       "url": "https://www.sec.gov/newsroom/press-releases",
       "status": "ok",
-      "asOf": "2026-12-16T22:36:27.699Z",
-      "lastAttempt": "2026-12-16T22:36:27.699Z",
+      "asOf": "2026-12-17T05:41:58.715Z",
+      "lastAttempt": "2026-12-17T05:41:58.715Z",
       "message": "20 則新聞；來源更新正常"
     }
   ]
