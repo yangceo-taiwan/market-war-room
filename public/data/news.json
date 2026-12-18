@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T05:08:58.179Z",
+  "updatedAt": "2026-12-18T19:42:38.002Z",
   "status": "ok",
   "items": [
+    {
+      "id": "0f6d24d770e46f",
+      "title": "    SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings\n",
+      "titleZh": "【法規｜英文原題待人工校訂】    SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings\n",
+      "source": "U.S. SEC",
+      "publishedAt": "2026-12-18T13:50:00.000Z",
+      "category": "法規",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
+    },
     {
       "id": "b4314e635f408f",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -104,8 +113,8 @@
     },
     {
       "id": "5576d54b5e25b8",
-      "title": "    SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election\n",
-      "titleZh": "【法規｜英文原題待人工校訂】    SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election\n",
+      "title": "  SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election\n",
+      "titleZh": "【法規｜英文原題待人工校訂】  SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election\n",
       "source": "U.S. SEC",
       "publishedAt": "2026-12-16T14:30:24.000Z",
       "category": "法規",
@@ -164,15 +173,6 @@
       "publishedAt": "2026-12-11T17:39:07.000Z",
       "category": "法規",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee"
-    },
-    {
-      "id": "945176581ec888",
-      "title": "  SEC Appoints Steven D. Laughton to Second Term on PCAOB\n",
-      "titleZh": "【法規｜英文原題待人工校訂】  SEC Appoints Steven D. Laughton to Second Term on PCAOB\n",
-      "source": "U.S. SEC",
-      "publishedAt": "2026-12-11T16:18:00.000Z",
-      "category": "法規",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob"
     },
     {
       "id": "d0d0930caf4f90",
