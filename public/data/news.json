@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T19:41:33.249Z",
+  "updatedAt": "2026-12-18T05:08:58.179Z",
   "status": "ok",
   "items": [
+    {
+      "id": "b4314e635f408f",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "source": "Federal Reserve",
+      "publishedAt": "2026-12-17T20:30:00.000Z",
+      "category": "央行",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+    },
     {
       "id": "657db3d308b5e1",
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
@@ -20,6 +29,78 @@
       "publishedAt": "2026-12-17T16:00:00.000Z",
       "category": "央行",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
+    },
+    {
+      "id": "a29a4fbdcfa71f",
+      "title": "證交所攜手台新證券 共同舉辦推動優質企業啓航資本市場交流會",
+      "titleZh": "證交所攜手台新證券 共同舉辦推動優質企業啓航資本市場交流會",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-17T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a283b05c31009c"
+    },
+    {
+      "id": "46874b72ef092d",
+      "title": "凌嘉科技(股)公司於115年12月17日送件申請股票上市",
+      "titleZh": "凌嘉科技(股)公司於115年12月17日送件申請股票上市",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-17T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a28397f62c008e"
+    },
+    {
+      "id": "ef0d8045f88fe2",
+      "title": "「創新引領未來：多元技術與市場拓展之路」 115年下半年度臺灣創新板（tib-創）法說會首日 永悅健康、聚恆及聚賢研發領銜登場展現多元前瞻技術實力",
+      "titleZh": "「創新引領未來：多元技術與市場拓展之路」 115年下半年度臺灣創新板（tib-創）法說會首日 永悅健康、聚恆及聚賢研發領銜登場展現多元前瞻技術實力",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-17T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2839060f4008a"
+    },
+    {
+      "id": "80575385819b96",
+      "title": "證交所再修正公布注意暨處置規定，自115年12月18日起實施",
+      "titleZh": "證交所再修正公布注意暨處置規定，自115年12月18日起實施",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-17T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a283835d5f0086"
+    },
+    {
+      "id": "1240c195f4e351",
+      "title": "吉晟生技(證券代號：7762)等三檔證券採競價拍賣方式辦理承銷，於12月17日順利完成",
+      "titleZh": "吉晟生技(證券代號：7762)等三檔證券採競價拍賣方式辦理承銷，於12月17日順利完成",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-17T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a283793008007e"
+    },
+    {
+      "id": "ebf81a97247cc4",
+      "title": "英柏得科技股份有限公司、貝爾威勒電子股份有限公司及大大寬頻股份有限公司股票自115年12月18日開始上市買賣",
+      "titleZh": "英柏得科技股份有限公司、貝爾威勒電子股份有限公司及大大寬頻股份有限公司股票自115年12月18日開始上市買賣",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-17T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a283750e3c0078"
+    },
+    {
+      "id": "8e93eb549bc314",
+      "title": "臺灣證券交易所對富威電力股份有限公司(代號：6994)違反重大訊息規定，處以新台幣3萬元違約金",
+      "titleZh": "臺灣證券交易所對富威電力股份有限公司(代號：6994)違反重大訊息規定，處以新台幣3萬元違約金",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-17T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2836a0a7a0072"
+    },
+    {
+      "id": "319a88f0de0087",
+      "title": "以火為筆 舞出創新 「即將成真火舞團」點亮國際舞臺 證交所「創新板」與文總攜手推出《創新辦桌》第六集",
+      "titleZh": "以火為筆 舞出創新 「即將成真火舞團」點亮國際舞臺 證交所「創新板」與文總攜手推出《創新辦桌》第六集",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-17T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a27e25adaf003b"
     },
     {
       "id": "5576d54b5e25b8",
@@ -49,15 +130,6 @@
       "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a27e5e4d320045"
     },
     {
-      "id": "6d288b1424e1a4",
-      "title": "耐特科技材料股份有限公司股票自115年12月17日開始上市買賣",
-      "titleZh": "耐特科技材料股份有限公司股票自115年12月17日開始上市買賣",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-16T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a27e1f9a100037"
-    },
-    {
       "id": "b18c5060bc1848",
       "title": "  SEC Hosts Examinations Summit With CFTC, FINRA and NFA\n",
       "titleZh": "【法規｜英文原題待人工校訂】  SEC Hosts Examinations Summit With CFTC, FINRA and NFA\n",
@@ -67,24 +139,6 @@
       "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"
     },
     {
-      "id": "d6dbb48e7745ab",
-      "title": "裕慶金屬股份有限公司(公司簡稱：裕慶-KY，公司代號：6957)上市普通股暨以其為標的之上市認購(售)權證自115年12月16日起暫停交易",
-      "titleZh": "裕慶金屬股份有限公司(公司簡稱：裕慶-KY，公司代號：6957)上市普通股暨以其為標的之上市認購(售)權證自115年12月16日起暫停交易",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-15T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2793ca5c3001a"
-    },
-    {
-      "id": "7a788a7cb5437d",
-      "title": "宏碁遊戲股份有限公司上市股票自本（115）年 12 月 16 日起得為融資融券交易",
-      "titleZh": "宏碁遊戲股份有限公司上市股票自本（115）年 12 月 16 日起得為融資融券交易",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-15T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a278ff7da40016"
-    },
-    {
       "id": "2d2a14fdf71b02",
       "title": "  SEC Approves 2027 PCAOB Budget and Accounting Support Fee\n",
       "titleZh": "【法規｜英文原題待人工校訂】  SEC Approves 2027 PCAOB Budget and Accounting Support Fee\n",
@@ -92,42 +146,6 @@
       "publishedAt": "2026-12-14T16:45:00.000Z",
       "category": "法規",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
-    },
-    {
-      "id": "1f9b472615820d",
-      "title": "臺灣證券交易所針對三集瑞科技國際集團股份有限公司（三集瑞-KY，證券代號: 6862）違反重大訊息規定，處以新臺幣3萬元之違約金",
-      "titleZh": "臺灣證券交易所針對三集瑞科技國際集團股份有限公司（三集瑞-KY，證券代號: 6862）違反重大訊息規定，處以新臺幣3萬元之違約金",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-14T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2742feda1000e"
-    },
-    {
-      "id": "ca2dc8fdb2602b",
-      "title": "台寶生醫(股)公司於115年12月14日送件申請股票於臺灣創新板(tib-創)上市",
-      "titleZh": "台寶生醫(股)公司於115年12月14日送件申請股票於臺灣創新板(tib-創)上市",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-14T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2742ce915000a"
-    },
-    {
-      "id": "64312c4b5f9f79",
-      "title": "證交所聯手國發會SIT前進韓國COMEUP，鏈結國際新創生態系拓展臺灣創新板國際能見度",
-      "titleZh": "證交所聯手國發會SIT前進韓國COMEUP，鏈結國際新創生態系拓展臺灣創新板國際能見度",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-14T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2742726360006"
-    },
-    {
-      "id": "8762ca5f42eecf",
-      "title": "上週外資在集中市場賣超1,298.69億元，賣超台新新光金4.99萬張最多，另買超台塑2.68萬張最多",
-      "titleZh": "上週外資在集中市場賣超1,298.69億元，賣超台新新光金4.99萬張最多，另買超台塑2.68萬張最多",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-14T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a27274e0b90042"
     },
     {
       "id": "642ff535958a34",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-11T16:00:00.000Z",
       "category": "央行",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
-    },
-    {
-      "id": "519ef2f31bdc00",
-      "title": "本週發行量加權股價指數跌幅約為10.13%，上市股票總市值達120.70兆元",
-      "titleZh": "本週發行量加權股價指數跌幅約為10.13%，上市股票總市值達120.70兆元",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-11T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2594e8801a2648d6b7c003d"
-    },
-    {
-      "id": "9e93363e538c49",
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "titleZh": "【央行｜英文原題待人工校訂】Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "source": "Federal Reserve",
-      "publishedAt": "2026-12-10T16:45:00.000Z",
-      "category": "央行",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm"
     }
   ]
 }
