@@ -1,16 +1,61 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T19:42:38.002Z",
+  "updatedAt": "2026-12-19T04:59:09.800Z",
   "status": "ok",
   "items": [
     {
+      "id": "23c315e3cbccb6",
+      "title": "    SEC Rescinds Regulation NMS Rules 611 and 610(e)\n",
+      "titleZh": "【法規｜英文原題待人工校訂】    SEC Rescinds Regulation NMS Rules 611 and 610(e)\n",
+      "source": "U.S. SEC",
+      "publishedAt": "2026-12-18T21:12:39.000Z",
+      "category": "法規",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
+    },
+    {
       "id": "0f6d24d770e46f",
-      "title": "    SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings\n",
-      "titleZh": "【法規｜英文原題待人工校訂】    SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings\n",
+      "title": "  SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings\n",
+      "titleZh": "【法規｜英文原題待人工校訂】  SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings\n",
       "source": "U.S. SEC",
       "publishedAt": "2026-12-18T13:50:00.000Z",
       "category": "法規",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
+    },
+    {
+      "id": "13e27e18d84918",
+      "title": "權證資訊查詢再升級，證交所「權證資訊揭露平台」已改版上線！",
+      "titleZh": "權證資訊查詢再升級，證交所「權證資訊揭露平台」已改版上線！",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-18T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a288991ee300b4"
+    },
+    {
+      "id": "8885a64063d1ad",
+      "title": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）法說會第二日巨鎧精密、雲象科技、嘉雨思聚焦智慧車燈、數位病理與高速傳輸領域",
+      "titleZh": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）法說會第二日巨鎧精密、雲象科技、嘉雨思聚焦智慧車燈、數位病理與高速傳輸領域",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-18T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a28891570400b0"
+    },
+    {
+      "id": "92486b9e42dab7",
+      "title": "本週發行量加權股價指數漲幅約為4.41%，上市股票總市值達126.05兆元",
+      "titleZh": "本週發行量加權股價指數漲幅約為4.41%，上市股票總市值達126.05兆元",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-18T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a288844ad200ac"
+    },
+    {
+      "id": "d4b20e80249105",
+      "title": "通寶半導體設計(股)公司於115年12月18日送件申請股票於臺灣創新板(tib-創)上市",
+      "titleZh": "通寶半導體設計(股)公司於115年12月18日送件申請股票於臺灣創新板(tib-創)上市",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-18T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a287e7f0aa00a1"
     },
     {
       "id": "b4314e635f408f",
@@ -94,24 +139,6 @@
       "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a283750e3c0078"
     },
     {
-      "id": "8e93eb549bc314",
-      "title": "臺灣證券交易所對富威電力股份有限公司(代號：6994)違反重大訊息規定，處以新台幣3萬元違約金",
-      "titleZh": "臺灣證券交易所對富威電力股份有限公司(代號：6994)違反重大訊息規定，處以新台幣3萬元違約金",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-17T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2836a0a7a0072"
-    },
-    {
-      "id": "319a88f0de0087",
-      "title": "以火為筆 舞出創新 「即將成真火舞團」點亮國際舞臺 證交所「創新板」與文總攜手推出《創新辦桌》第六集",
-      "titleZh": "以火為筆 舞出創新 「即將成真火舞團」點亮國際舞臺 證交所「創新板」與文總攜手推出《創新辦桌》第六集",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-17T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a27e25adaf003b"
-    },
-    {
       "id": "5576d54b5e25b8",
       "title": "  SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election\n",
       "titleZh": "【法規｜英文原題待人工校訂】  SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election\n",
@@ -119,24 +146,6 @@
       "publishedAt": "2026-12-16T14:30:24.000Z",
       "category": "法規",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
-    },
-    {
-      "id": "c7ab961d34491b",
-      "title": "裕慶金屬股份有限公司（公司簡稱：裕慶-KY，公司代號：6957）上市普通股暨以其為標的之上市認購（售）權證自115年12月17日起恢復交易",
-      "titleZh": "裕慶金屬股份有限公司（公司簡稱：裕慶-KY，公司代號：6957）上市普通股暨以其為標的之上市認購（售）權證自115年12月17日起恢復交易",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-16T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a27e731f8e004c"
-    },
-    {
-      "id": "ed9445c658afc1",
-      "title": "證交所「員工獎酬與激勵策略高峰座談會」圓滿落幕　助上市公司精進獎酬制度、厚植企業競爭力",
-      "titleZh": "證交所「員工獎酬與激勵策略高峰座談會」圓滿落幕　助上市公司精進獎酬制度、厚植企業競爭力",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-16T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a27e5e4d320045"
     },
     {
       "id": "b18c5060bc1848",
@@ -164,15 +173,6 @@
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "category": "法規",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
-    },
-    {
-      "id": "9c4c224a3a14c3",
-      "title": "  SEC Seeks Candidates for Membership on the Investor Advisory Committee\n",
-      "titleZh": "【法規｜英文原題待人工校訂】  SEC Seeks Candidates for Membership on the Investor Advisory Committee\n",
-      "source": "U.S. SEC",
-      "publishedAt": "2026-12-11T17:39:07.000Z",
-      "category": "法規",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee"
     },
     {
       "id": "d0d0930caf4f90",
