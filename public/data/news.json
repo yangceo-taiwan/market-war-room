@@ -1,12 +1,84 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T05:24:19.666Z",
+  "updatedAt": "2026-12-21T22:33:26.619Z",
   "status": "ok",
   "items": [
     {
+      "id": "d531088ef6edef",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "source": "Federal Reserve",
+      "publishedAt": "2026-12-21T21:00:00.000Z",
+      "category": "央行",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+    },
+    {
+      "id": "2465c25568b0fa",
+      "title": "    SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme\n",
+      "titleZh": "【法規｜英文原題待人工校訂】    SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme\n",
+      "source": "U.S. SEC",
+      "publishedAt": "2026-12-21T16:52:41.000Z",
+      "category": "法規",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
+    },
+    {
+      "id": "9d1fdc9b128b32",
+      "title": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）法說會第三日 富田、奧義賽博展現實體 AI 應用與 AI 資安防禦動能",
+      "titleZh": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）法說會第三日 富田、奧義賽博展現實體 AI 應用與 AI 資安防禦動能",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-21T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2982797f500d9"
+    },
+    {
+      "id": "89bebc406e82b5",
+      "title": "英屬開曼群島商禾碩康股份有限公司 NPIC Cayman (簡稱：禾碩康-KY，證券代號：7874）股票自115年12月22日上市開始買賣",
+      "titleZh": "英屬開曼群島商禾碩康股份有限公司 NPIC Cayman (簡稱：禾碩康-KY，證券代號：7874）股票自115年12月22日上市開始買賣",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-21T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2981e71ed00d5"
+    },
+    {
+      "id": "38444c0f48e5df",
+      "title": "首屆綠色證券認證結果出爐　44家上市櫃公司獲證",
+      "titleZh": "首屆綠色證券認證結果出爐　44家上市櫃公司獲證",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-21T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2980fe71f00d1"
+    },
+    {
+      "id": "3a056a9e4b59ce",
+      "title": "全體證券商115年11月稅後淨利14.02億元，累計稅後淨利2,101.76億元",
+      "titleZh": "全體證券商115年11月稅後淨利14.02億元，累計稅後淨利2,101.76億元",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-21T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a297ff45c000cd"
+    },
+    {
+      "id": "c332f73c6f4cd9",
+      "title": "華南永昌投信募集發行之華南永昌娛樂科技ETF，自115年12月23日起掛牌上市，並得辦理融資融券",
+      "titleZh": "華南永昌投信募集發行之華南永昌娛樂科技ETF，自115年12月23日起掛牌上市，並得辦理融資融券",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-21T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a297e99de700c9"
+    },
+    {
+      "id": "acc1980cd2d809",
+      "title": "上週外資在集中市場買超271.35億元，買超中信金18.30萬張最多，另賣超台塑12.10萬張最多",
+      "titleZh": "上週外資在集中市場買超271.35億元，買超中信金18.30萬張最多，另賣超台塑12.10萬張最多",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-21T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2974e423400be"
+    },
+    {
       "id": "23c315e3cbccb6",
-      "title": "    SEC Rescinds Regulation NMS Rules 611 and 610(e)\n",
-      "titleZh": "【法規｜英文原題待人工校訂】    SEC Rescinds Regulation NMS Rules 611 and 610(e)\n",
+      "title": "  SEC Rescinds Regulation NMS Rules 611 and 610(e)\n",
+      "titleZh": "【法規｜英文原題待人工校訂】  SEC Rescinds Regulation NMS Rules 611 and 610(e)\n",
       "source": "U.S. SEC",
       "publishedAt": "2026-12-18T21:12:39.000Z",
       "category": "法規",
@@ -85,60 +157,6 @@
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm"
     },
     {
-      "id": "a29a4fbdcfa71f",
-      "title": "證交所攜手台新證券 共同舉辦推動優質企業啓航資本市場交流會",
-      "titleZh": "證交所攜手台新證券 共同舉辦推動優質企業啓航資本市場交流會",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-17T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a283b05c31009c"
-    },
-    {
-      "id": "46874b72ef092d",
-      "title": "凌嘉科技(股)公司於115年12月17日送件申請股票上市",
-      "titleZh": "凌嘉科技(股)公司於115年12月17日送件申請股票上市",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-17T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a28397f62c008e"
-    },
-    {
-      "id": "ef0d8045f88fe2",
-      "title": "「創新引領未來：多元技術與市場拓展之路」 115年下半年度臺灣創新板（tib-創）法說會首日 永悅健康、聚恆及聚賢研發領銜登場展現多元前瞻技術實力",
-      "titleZh": "「創新引領未來：多元技術與市場拓展之路」 115年下半年度臺灣創新板（tib-創）法說會首日 永悅健康、聚恆及聚賢研發領銜登場展現多元前瞻技術實力",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-17T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2839060f4008a"
-    },
-    {
-      "id": "80575385819b96",
-      "title": "證交所再修正公布注意暨處置規定，自115年12月18日起實施",
-      "titleZh": "證交所再修正公布注意暨處置規定，自115年12月18日起實施",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-17T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a283835d5f0086"
-    },
-    {
-      "id": "1240c195f4e351",
-      "title": "吉晟生技(證券代號：7762)等三檔證券採競價拍賣方式辦理承銷，於12月17日順利完成",
-      "titleZh": "吉晟生技(證券代號：7762)等三檔證券採競價拍賣方式辦理承銷，於12月17日順利完成",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-17T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a283793008007e"
-    },
-    {
-      "id": "ebf81a97247cc4",
-      "title": "英柏得科技股份有限公司、貝爾威勒電子股份有限公司及大大寬頻股份有限公司股票自115年12月18日開始上市買賣",
-      "titleZh": "英柏得科技股份有限公司、貝爾威勒電子股份有限公司及大大寬頻股份有限公司股票自115年12月18日開始上市買賣",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-17T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a283750e3c0078"
-    },
-    {
       "id": "5576d54b5e25b8",
       "title": "  SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election\n",
       "titleZh": "【法規｜英文原題待人工校訂】  SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election\n",
@@ -164,24 +182,6 @@
       "publishedAt": "2026-12-14T16:45:00.000Z",
       "category": "法規",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
-    },
-    {
-      "id": "642ff535958a34",
-      "title": "  SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions\n",
-      "titleZh": "【法規｜英文原題待人工校訂】  SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions\n",
-      "source": "U.S. SEC",
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "category": "法規",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions"
-    },
-    {
-      "id": "d0d0930caf4f90",
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "source": "Federal Reserve",
-      "publishedAt": "2026-12-11T16:00:00.000Z",
-      "category": "央行",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm"
     }
   ]
 }
