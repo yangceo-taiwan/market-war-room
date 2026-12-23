@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T20:48:43.919Z",
+  "updatedAt": "2026-12-23T05:51:31.200Z",
   "status": "ok",
   "items": [
+    {
+      "id": "eedafa99f67c22",
+      "title": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）法說會第四日 稜研科技、暉盛、金萬林聚焦通訊、先進設備與精準醫療布局",
+      "titleZh": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）法說會第四日 稜研科技、暉盛、金萬林聚焦通訊、先進設備與精準醫療布局",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-22T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a29d3aa3e700e6"
+    },
     {
       "id": "d531088ef6edef",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
@@ -119,15 +128,6 @@
       "publishedAt": "2026-12-18T05:30:00.000Z",
       "category": "台股",
       "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a288844ad200ac"
-    },
-    {
-      "id": "d4b20e80249105",
-      "title": "通寶半導體設計(股)公司於115年12月18日送件申請股票於臺灣創新板(tib-創)上市",
-      "titleZh": "通寶半導體設計(股)公司於115年12月18日送件申請股票於臺灣創新板(tib-創)上市",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-18T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a287e7f0aa00a1"
     },
     {
       "id": "b4314e635f408f",
