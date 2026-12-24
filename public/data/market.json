@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "updatedAt": "2026-12-24T05:55:50.224Z",
+  "updatedAt": "2026-12-24T20:36:04.974Z",
   "timezone": "Asia/Taipei",
-  "session": "noon",
-  "dailyTrend": "bull",
+  "session": "morning",
+  "dailyTrend": "mixed",
   "hourlyTrend": "mixed",
   "temperature": {
-    "score": 68,
-    "label": "風險偏好",
-    "lamp": "green"
+    "score": 60,
+    "label": "中性偏穩",
+    "lamp": "yellow"
   },
   "metrics": [
     {
@@ -29,12 +29,12 @@
       "id": "sp500",
       "name": "S&P 500",
       "symbol": "SPX",
-      "value": 7378.43994140625,
-      "change": 60.3701171875,
-      "changePercent": 0.824945902917029,
+      "value": 7430.93017578125,
+      "change": 52.490234375,
+      "changePercent": 0.7114001711992785,
       "unit": "點",
       "direction": "bull",
-      "asOf": "2026-12-23T14:30:00.000Z",
+      "asOf": "2026-12-24T14:30:00.000Z",
       "sourceId": "yahoo",
       "status": "ok"
     },
@@ -42,12 +42,12 @@
       "id": "nasdaq",
       "name": "Nasdaq",
       "symbol": "NDX",
-      "value": 25028.9609375,
-      "change": 282.98046875,
-      "changePercent": 1.1435411464393443,
+      "value": 25187.150390625,
+      "change": 158.189453125,
+      "changePercent": 0.6320256502857471,
       "unit": "點",
       "direction": "bull",
-      "asOf": "2026-12-23T14:30:00.000Z",
+      "asOf": "2026-12-24T14:30:00.000Z",
       "sourceId": "yahoo",
       "status": "ok"
     },
@@ -55,12 +55,12 @@
       "id": "dow",
       "name": "Dow Jones",
       "symbol": "DJIA",
-      "value": 50106.4609375,
-      "change": 325.23046875,
-      "changePercent": 0.6533194653638832,
+      "value": 50539.1484375,
+      "change": 432.6875,
+      "changePercent": 0.8635363422288199,
       "unit": "點",
       "direction": "bull",
-      "asOf": "2026-12-23T14:30:00.000Z",
+      "asOf": "2026-12-24T14:30:00.000Z",
       "sourceId": "yahoo",
       "status": "ok"
     },
@@ -68,12 +68,12 @@
       "id": "sox",
       "name": "費城半導體",
       "symbol": "SOX",
-      "value": 9831.26953125,
-      "change": 168.6298828125,
-      "changePercent": 1.745174082319921,
+      "value": 9743.2529296875,
+      "change": -88.0166015625,
+      "changePercent": -0.8952719817387522,
       "unit": "點",
-      "direction": "bull",
-      "asOf": "2026-12-23T14:30:00.000Z",
+      "direction": "bear",
+      "asOf": "2026-12-24T14:30:00.000Z",
       "sourceId": "yahoo",
       "status": "ok"
     },
@@ -81,12 +81,12 @@
       "id": "vix",
       "name": "波動率指數",
       "symbol": "VIX",
-      "value": 17.35,
-      "change": 0.3500000000000014,
-      "changePercent": 2.058823529411773,
+      "value": 15.68,
+      "change": -1.6700000000000017,
+      "changePercent": -9.62536023054756,
       "unit": "點",
-      "direction": "bull",
-      "asOf": "2026-12-22T22:00:00.000Z",
+      "direction": "bear",
+      "asOf": "2026-12-23T22:00:00.000Z",
       "sourceId": "fred",
       "status": "ok"
     },
@@ -99,7 +99,7 @@
       "changePercent": null,
       "unit": "比率",
       "direction": "mixed",
-      "asOf": "2026-12-24T05:55:50.224Z",
+      "asOf": "2026-12-24T20:36:04.974Z",
       "sourceId": "cboe",
       "status": "ok"
     },
@@ -107,9 +107,9 @@
       "id": "usdtwd",
       "name": "美元／台幣",
       "symbol": "USD/TWD",
-      "value": 33.04100036621094,
-      "change": -0.036899566650390625,
-      "changePercent": -0.1115535349139038,
+      "value": 32.99300003051758,
+      "change": -0.08489990234375,
+      "changePercent": -0.2566665432692901,
       "unit": "匯率",
       "direction": "bear",
       "asOf": "2026-12-24T00:00:00.000Z",
@@ -149,8 +149,8 @@
       "name": "Yahoo Finance 公開圖表端點",
       "url": "https://finance.yahoo.com/",
       "status": "ok",
-      "asOf": "2026-12-24T00:00:00.000Z",
-      "lastAttempt": "2026-12-24T05:55:50.224Z",
+      "asOf": "2026-12-24T14:30:00.000Z",
+      "lastAttempt": "2026-12-24T20:36:04.974Z",
       "message": "5/5 個市場系列更新成功；非官方 API、無 SLA"
     },
     {
@@ -158,8 +158,8 @@
       "name": "FRED（聖路易聯邦準備銀行）",
       "url": "https://fred.stlouisfed.org/",
       "status": "ok",
-      "asOf": "2026-12-22T22:00:00.000Z",
-      "lastAttempt": "2026-12-24T05:55:50.224Z",
+      "asOf": "2026-12-23T22:00:00.000Z",
+      "lastAttempt": "2026-12-24T20:36:04.974Z",
       "message": "3/3 個系列更新成功"
     },
     {
@@ -168,23 +168,23 @@
       "url": "https://openapi.twse.com.tw/v1/indicesReport/MI_5MINS_HIST",
       "status": "ok",
       "asOf": "2026-12-23T05:30:00.000Z",
-      "lastAttempt": "2026-12-24T05:55:50.224Z"
+      "lastAttempt": "2026-12-24T20:36:04.974Z"
     },
     {
       "id": "cboe",
       "name": "Cboe Daily Market Statistics",
       "url": "https://www.cboe.com/us/options/market_statistics/daily/",
       "status": "ok",
-      "asOf": "2026-12-24T05:55:50.224Z",
-      "lastAttempt": "2026-12-24T05:55:50.224Z"
+      "asOf": "2026-12-24T20:36:04.974Z",
+      "lastAttempt": "2026-12-24T20:36:04.974Z"
     },
     {
       "id": "feeds",
       "name": "官方新聞 RSS / OpenAPI",
       "url": "https://www.sec.gov/newsroom/press-releases",
       "status": "ok",
-      "asOf": "2026-12-24T05:55:50.224Z",
-      "lastAttempt": "2026-12-24T05:55:50.224Z",
+      "asOf": "2026-12-24T20:36:04.974Z",
+      "lastAttempt": "2026-12-24T20:36:04.974Z",
       "message": "20 則新聞；來源更新正常"
     }
   ]
