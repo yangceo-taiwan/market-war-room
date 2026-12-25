@@ -1,8 +1,44 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T20:36:04.974Z",
+  "updatedAt": "2026-12-25T05:49:59.009Z",
   "status": "ok",
   "items": [
+    {
+      "id": "acab53d7faeefc",
+      "title": "第23屆「校園證券投資智慧王」全國大專院校知識競賽活動圓滿閉幕，總決賽由國立臺北大學獲得冠軍！",
+      "titleZh": "第23屆「校園證券投資智慧王」全國大專院校知識競賽活動圓滿閉幕，總決賽由國立臺北大學獲得冠軍！",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-24T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2a7b1a55a015f"
+    },
+    {
+      "id": "7e86c7cf03f5da",
+      "title": "證交所攜手台經院與資策會推出臺灣創新板(tib-創)半導體、數位雲端、綠能環保及生技醫療產業之洞察報告",
+      "titleZh": "證交所攜手台經院與資策會推出臺灣創新板(tib-創)半導體、數位雲端、綠能環保及生技醫療產業之洞察報告",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-24T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2a7a99b08015b"
+    },
+    {
+      "id": "461b9d30f9e6d6",
+      "title": "臺灣證券交易所訂於12月29日召開有價證券上市審議委員會第905次會議，將審議TLC BioSciences Corp.之申請股票第一上市案",
+      "titleZh": "臺灣證券交易所訂於12月29日召開有價證券上市審議委員會第905次會議，將審議TLC BioSciences Corp.之申請股票第一上市案",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-24T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2a79aaa760157"
+    },
+    {
+      "id": "a656966e9141c2",
+      "title": "本週發行量加權股價指數跌幅約為1.03%，上市股票總市值達124.76兆元",
+      "titleZh": "本週發行量加權股價指數跌幅約為1.03%，上市股票總市值達124.76兆元",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-24T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2a7683ac90153"
+    },
     {
       "id": "081accf9d5b93c",
       "title": "饗賓(證券代號：7883)採競價拍賣方式辦理承銷，於今(12/23)日順利完成",
@@ -76,33 +112,6 @@
       "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2980fe71f00d1"
     },
     {
-      "id": "3a056a9e4b59ce",
-      "title": "全體證券商115年11月稅後淨利14.02億元，累計稅後淨利2,101.76億元",
-      "titleZh": "全體證券商115年11月稅後淨利14.02億元，累計稅後淨利2,101.76億元",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-21T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a297ff45c000cd"
-    },
-    {
-      "id": "c332f73c6f4cd9",
-      "title": "華南永昌投信募集發行之華南永昌娛樂科技ETF，自115年12月23日起掛牌上市，並得辦理融資融券",
-      "titleZh": "華南永昌投信募集發行之華南永昌娛樂科技ETF，自115年12月23日起掛牌上市，並得辦理融資融券",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-21T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a297e99de700c9"
-    },
-    {
-      "id": "acc1980cd2d809",
-      "title": "上週外資在集中市場買超271.35億元，買超中信金18.30萬張最多，另賣超台塑12.10萬張最多",
-      "titleZh": "上週外資在集中市場買超271.35億元，買超中信金18.30萬張最多，另賣超台塑12.10萬張最多",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-21T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2974e423400be"
-    },
-    {
       "id": "23c315e3cbccb6",
       "title": "  SEC Rescinds Regulation NMS Rules 611 and 610(e)\n",
       "titleZh": "【法規｜英文原題待人工校訂】  SEC Rescinds Regulation NMS Rules 611 and 610(e)\n",
@@ -119,15 +128,6 @@
       "publishedAt": "2026-12-18T13:50:00.000Z",
       "category": "法規",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings"
-    },
-    {
-      "id": "13e27e18d84918",
-      "title": "權證資訊查詢再升級，證交所「權證資訊揭露平台」已改版上線！",
-      "titleZh": "權證資訊查詢再升級，證交所「權證資訊揭露平台」已改版上線！",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-18T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a288991ee300b4"
     },
     {
       "id": "b4314e635f408f",
