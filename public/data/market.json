@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "updatedAt": "2026-12-25T05:49:59.009Z",
+  "updatedAt": "2026-12-25T20:30:23.278Z",
   "timezone": "Asia/Taipei",
-  "session": "noon",
+  "session": "morning",
   "dailyTrend": "bull",
   "hourlyTrend": "mixed",
   "temperature": {
@@ -99,7 +99,7 @@
       "changePercent": null,
       "unit": "比率",
       "direction": "mixed",
-      "asOf": "2026-12-25T05:49:59.009Z",
+      "asOf": "2026-12-25T20:30:23.278Z",
       "sourceId": "cboe",
       "status": "ok"
     },
@@ -107,9 +107,9 @@
       "id": "usdtwd",
       "name": "美元／台幣",
       "symbol": "USD/TWD",
-      "value": 32.99100112915039,
-      "change": -0.0626983642578125,
-      "changePercent": -0.18968637465321012,
+      "value": 32.98400115966797,
+      "change": -0.06969833374023438,
+      "changePercent": -0.21086394203509384,
       "unit": "匯率",
       "direction": "bear",
       "asOf": "2026-12-25T00:00:00.000Z",
@@ -150,7 +150,7 @@
       "url": "https://finance.yahoo.com/",
       "status": "ok",
       "asOf": "2026-12-25T00:00:00.000Z",
-      "lastAttempt": "2026-12-25T05:49:59.009Z",
+      "lastAttempt": "2026-12-25T20:30:23.278Z",
       "message": "5/5 個市場系列更新成功；非官方 API、無 SLA"
     },
     {
@@ -159,7 +159,7 @@
       "url": "https://fred.stlouisfed.org/",
       "status": "ok",
       "asOf": "2026-12-23T22:00:00.000Z",
-      "lastAttempt": "2026-12-25T05:49:59.009Z",
+      "lastAttempt": "2026-12-25T20:30:23.278Z",
       "message": "3/3 個系列更新成功"
     },
     {
@@ -168,23 +168,23 @@
       "url": "https://openapi.twse.com.tw/v1/indicesReport/MI_5MINS_HIST",
       "status": "ok",
       "asOf": "2026-12-24T05:30:00.000Z",
-      "lastAttempt": "2026-12-25T05:49:59.009Z"
+      "lastAttempt": "2026-12-25T20:30:23.278Z"
     },
     {
       "id": "cboe",
       "name": "Cboe Daily Market Statistics",
       "url": "https://www.cboe.com/us/options/market_statistics/daily/",
       "status": "ok",
-      "asOf": "2026-12-25T05:49:59.009Z",
-      "lastAttempt": "2026-12-25T05:49:59.009Z"
+      "asOf": "2026-12-25T20:30:23.278Z",
+      "lastAttempt": "2026-12-25T20:30:23.278Z"
     },
     {
       "id": "feeds",
       "name": "官方新聞 RSS / OpenAPI",
       "url": "https://www.sec.gov/newsroom/press-releases",
       "status": "ok",
-      "asOf": "2026-12-25T05:49:59.009Z",
-      "lastAttempt": "2026-12-25T05:49:59.009Z",
+      "asOf": "2026-12-25T20:30:23.278Z",
+      "lastAttempt": "2026-12-25T20:30:23.278Z",
       "message": "20 則新聞；來源更新正常"
     }
   ]
