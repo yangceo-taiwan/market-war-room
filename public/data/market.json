@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "mode": "live",
-  "updatedAt": "2026-12-27T19:40:16.652Z",
+  "updatedAt": "2026-12-28T06:08:03.717Z",
   "timezone": "Asia/Taipei",
-  "session": "morning",
+  "session": "noon",
   "dailyTrend": "bull",
   "hourlyTrend": "mixed",
   "temperature": {
@@ -99,7 +99,7 @@
       "changePercent": null,
       "unit": "比率",
       "direction": "mixed",
-      "asOf": "2026-12-27T19:40:16.652Z",
+      "asOf": "2026-12-28T06:08:03.717Z",
       "sourceId": "cboe",
       "status": "ok"
     },
@@ -107,12 +107,12 @@
       "id": "usdtwd",
       "name": "美元／台幣",
       "symbol": "USD/TWD",
-      "value": 33.018001556396484,
-      "change": -0.03569793701171875,
-      "changePercent": -0.10799982319327942,
+      "value": 33.0359992980957,
+      "change": -0.0177001953125,
+      "changePercent": -0.053549816159095584,
       "unit": "匯率",
       "direction": "bear",
-      "asOf": "2026-12-27T17:55:38.000Z",
+      "asOf": "2026-12-28T06:08:01.000Z",
       "sourceId": "yahoo",
       "status": "ok"
     },
@@ -149,8 +149,8 @@
       "name": "Yahoo Finance 公開圖表端點",
       "url": "https://finance.yahoo.com/",
       "status": "ok",
-      "asOf": "2026-12-27T17:55:38.000Z",
-      "lastAttempt": "2026-12-27T19:40:16.652Z",
+      "asOf": "2026-12-28T06:08:01.000Z",
+      "lastAttempt": "2026-12-28T06:08:03.717Z",
       "message": "5/5 個市場系列更新成功；非官方 API、無 SLA"
     },
     {
@@ -159,7 +159,7 @@
       "url": "https://fred.stlouisfed.org/",
       "status": "ok",
       "asOf": "2026-12-23T22:00:00.000Z",
-      "lastAttempt": "2026-12-27T19:40:16.652Z",
+      "lastAttempt": "2026-12-28T06:08:03.717Z",
       "message": "3/3 個系列更新成功"
     },
     {
@@ -168,23 +168,23 @@
       "url": "https://openapi.twse.com.tw/v1/indicesReport/MI_5MINS_HIST",
       "status": "ok",
       "asOf": "2026-12-24T05:30:00.000Z",
-      "lastAttempt": "2026-12-27T19:40:16.652Z"
+      "lastAttempt": "2026-12-28T06:08:03.717Z"
     },
     {
       "id": "cboe",
       "name": "Cboe Daily Market Statistics",
       "url": "https://www.cboe.com/us/options/market_statistics/daily/",
       "status": "ok",
-      "asOf": "2026-12-27T19:40:16.652Z",
-      "lastAttempt": "2026-12-27T19:40:16.652Z"
+      "asOf": "2026-12-28T06:08:03.717Z",
+      "lastAttempt": "2026-12-28T06:08:03.717Z"
     },
     {
       "id": "feeds",
       "name": "官方新聞 RSS / OpenAPI",
       "url": "https://www.sec.gov/newsroom/press-releases",
       "status": "ok",
-      "asOf": "2026-12-27T19:40:16.652Z",
-      "lastAttempt": "2026-12-27T19:40:16.652Z",
+      "asOf": "2026-12-28T06:08:03.717Z",
+      "lastAttempt": "2026-12-28T06:08:03.717Z",
       "message": "20 則新聞；來源更新正常"
     }
   ]
