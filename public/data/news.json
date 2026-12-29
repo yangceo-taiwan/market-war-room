@@ -1,8 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T06:08:03.717Z",
+  "updatedAt": "2026-12-29T00:09:36.504Z",
   "status": "ok",
   "items": [
+    {
+      "id": "b26394d4809f67",
+      "title": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）公司法人說明會圓滿落幕",
+      "titleZh": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）公司法人說明會圓滿落幕",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-28T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2bc104e72016b"
+    },
+    {
+      "id": "0028f82cddb9b8",
+      "title": "上週外資在集中市場買超704.85億元，買超華南金50.35萬張最多，另賣超台塑化9.57萬張最多",
+      "titleZh": "上週外資在集中市場買超704.85億元，買超華南金50.35萬張最多，另賣超台塑化9.57萬張最多",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-28T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2bb409f160163"
+    },
     {
       "id": "acab53d7faeefc",
       "title": "第23屆「校園證券投資智慧王」全國大專院校知識競賽活動圓滿閉幕，總決賽由國立臺北大學獲得冠軍！",
@@ -92,24 +110,6 @@
       "publishedAt": "2026-12-21T05:30:00.000Z",
       "category": "台股",
       "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2982797f500d9"
-    },
-    {
-      "id": "89bebc406e82b5",
-      "title": "英屬開曼群島商禾碩康股份有限公司 NPIC Cayman (簡稱：禾碩康-KY，證券代號：7874）股票自115年12月22日上市開始買賣",
-      "titleZh": "英屬開曼群島商禾碩康股份有限公司 NPIC Cayman (簡稱：禾碩康-KY，證券代號：7874）股票自115年12月22日上市開始買賣",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-21T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2981e71ed00d5"
-    },
-    {
-      "id": "38444c0f48e5df",
-      "title": "首屆綠色證券認證結果出爐　44家上市櫃公司獲證",
-      "titleZh": "首屆綠色證券認證結果出爐　44家上市櫃公司獲證",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-21T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2980fe71f00d1"
     },
     {
       "id": "23c315e3cbccb6",
