@@ -1,8 +1,71 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T07:02:39.167Z",
+  "updatedAt": "2026-12-29T21:48:25.723Z",
   "status": "ok",
   "items": [
+    {
+      "id": "e94e2af9cdba73",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "titleZh": "【央行｜英文原題待人工校訂】Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "source": "Federal Reserve",
+      "publishedAt": "2026-12-29T19:00:00.000Z",
+      "category": "央行",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
+    },
+    {
+      "id": "9e19d5ac0f4d41",
+      "title": "臺灣證券交易所有價證券上市審議委員會審議通過TLC BioSciences Corp.初次申請股票第一上市案",
+      "titleZh": "臺灣證券交易所有價證券上市審議委員會審議通過TLC BioSciences Corp.初次申請股票第一上市案",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-29T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c1711cd30190"
+    },
+    {
+      "id": "ecad5b80f2ceef",
+      "title": "合一生技(股)公司及震南鐵線(股)公司於115年12月29日送件申請股票上市",
+      "titleZh": "合一生技(股)公司及震南鐵線(股)公司於115年12月29日送件申請股票上市",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-29T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c14bd5bb018c"
+    },
+    {
+      "id": "921f9c0f109fc8",
+      "title": "碩通散熱(股)公司於115年12月29日送件申請股票於臺灣創新板(tib-創)上市",
+      "titleZh": "碩通散熱(股)公司於115年12月29日送件申請股票於臺灣創新板(tib-創)上市",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-29T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c11bea000188"
+    },
+    {
+      "id": "745472717cd899",
+      "title": "宇越生醫科技(股)公司於115年12月29日送件申請股票於臺灣創新板 (tib-創)上市",
+      "titleZh": "宇越生醫科技(股)公司於115年12月29日送件申請股票於臺灣創新板 (tib-創)上市",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-29T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c11378310183"
+    },
+    {
+      "id": "53e136dd2b606b",
+      "title": "超秦(證券代號：8345)採競價拍賣方式辦理承銷，於今(12/29)日順利完成",
+      "titleZh": "超秦(證券代號：8345)採競價拍賣方式辦理承銷，於今(12/29)日順利完成",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-29T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c0e1b67c017f"
+    },
+    {
+      "id": "697233eaaf0c6b",
+      "title": "臺灣證券交易所成為全球首家榮獲BSI頒發ISO 20400永續採購指南證書之證券交易所",
+      "titleZh": "臺灣證券交易所成為全球首家榮獲BSI頒發ISO 20400永續採購指南證書之證券交易所",
+      "source": "臺灣證券交易所",
+      "publishedAt": "2026-12-29T05:30:00.000Z",
+      "category": "台股",
+      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2c0cdd9c8017a"
+    },
     {
       "id": "b26394d4809f67",
       "title": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）公司法人說明會圓滿落幕",
@@ -40,51 +103,6 @@
       "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2a7a99b08015b"
     },
     {
-      "id": "461b9d30f9e6d6",
-      "title": "臺灣證券交易所訂於12月29日召開有價證券上市審議委員會第905次會議，將審議TLC BioSciences Corp.之申請股票第一上市案",
-      "titleZh": "臺灣證券交易所訂於12月29日召開有價證券上市審議委員會第905次會議，將審議TLC BioSciences Corp.之申請股票第一上市案",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-24T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2a79aaa760157"
-    },
-    {
-      "id": "a656966e9141c2",
-      "title": "本週發行量加權股價指數跌幅約為1.03%，上市股票總市值達124.76兆元",
-      "titleZh": "本週發行量加權股價指數跌幅約為1.03%，上市股票總市值達124.76兆元",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-24T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2a7683ac90153"
-    },
-    {
-      "id": "081accf9d5b93c",
-      "title": "饗賓(證券代號：7883)採競價拍賣方式辦理承銷，於今(12/23)日順利完成",
-      "titleZh": "饗賓(證券代號：7883)採競價拍賣方式辦理承銷，於今(12/23)日順利完成",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-23T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2a1a823680144"
-    },
-    {
-      "id": "802d6d1937d10f",
-      "title": "證交所「揚利躍升」賀羊年，限量紅包袋及春聯開放領取",
-      "titleZh": "證交所「揚利躍升」賀羊年，限量紅包袋及春聯開放領取",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-23T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2a199e2320140"
-    },
-    {
-      "id": "eedafa99f67c22",
-      "title": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）法說會第四日 稜研科技、暉盛、金萬林聚焦通訊、先進設備與精準醫療布局",
-      "titleZh": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）法說會第四日 稜研科技、暉盛、金萬林聚焦通訊、先進設備與精準醫療布局",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-22T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a29d3aa3e700e6"
-    },
-    {
       "id": "d531088ef6edef",
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
       "titleZh": "【央行｜英文原題待人工校訂】Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
@@ -101,15 +119,6 @@
       "publishedAt": "2026-12-21T16:52:41.000Z",
       "category": "法規",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
-    },
-    {
-      "id": "9d1fdc9b128b32",
-      "title": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）法說會第三日 富田、奧義賽博展現實體 AI 應用與 AI 資安防禦動能",
-      "titleZh": "「創新引領未來：多元技術與市場拓展之路」115年下半年度臺灣創新板（tib-創）法說會第三日 富田、奧義賽博展現實體 AI 應用與 AI 資安防禦動能",
-      "source": "臺灣證券交易所",
-      "publishedAt": "2026-12-21T05:30:00.000Z",
-      "category": "台股",
-      "url": "https://www.twse.com.tw/zh/about/news/news/content.html?8a8216d6a2736a5201a2982797f500d9"
     },
     {
       "id": "23c315e3cbccb6",
@@ -173,15 +182,6 @@
       "publishedAt": "2026-12-15T18:00:14.000Z",
       "category": "法規",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"
-    },
-    {
-      "id": "2d2a14fdf71b02",
-      "title": "  SEC Approves 2027 PCAOB Budget and Accounting Support Fee\n",
-      "titleZh": "【法規｜英文原題待人工校訂】  SEC Approves 2027 PCAOB Budget and Accounting Support Fee\n",
-      "source": "U.S. SEC",
-      "publishedAt": "2026-12-14T16:45:00.000Z",
-      "category": "法規",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee"
     }
   ]
 }
