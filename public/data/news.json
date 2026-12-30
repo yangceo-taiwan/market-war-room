@@ -1,8 +1,17 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T06:06:21.173Z",
+  "updatedAt": "2026-12-30T21:16:22.406Z",
   "status": "ok",
   "items": [
+    {
+      "id": "8655541140e0dc",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "titleZh": "【央行｜英文原題待人工校訂】Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "source": "Federal Reserve",
+      "publishedAt": "2026-12-30T19:00:00.000Z",
+      "category": "央行",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    },
     {
       "id": "e94e2af9cdba73",
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
@@ -173,15 +182,6 @@
       "publishedAt": "2026-12-16T14:30:24.000Z",
       "category": "法規",
       "url": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested"
-    },
-    {
-      "id": "b18c5060bc1848",
-      "title": "  SEC Hosts Examinations Summit With CFTC, FINRA and NFA\n",
-      "titleZh": "【法規｜英文原題待人工校訂】  SEC Hosts Examinations Summit With CFTC, FINRA and NFA\n",
-      "source": "U.S. SEC",
-      "publishedAt": "2026-12-15T18:00:14.000Z",
-      "category": "法規",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa"
     }
   ]
 }

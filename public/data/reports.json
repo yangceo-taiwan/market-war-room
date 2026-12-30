@@ -1,7 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T06:06:21.173Z",
+  "updatedAt": "2026-12-30T21:16:22.406Z",
   "reports": [
+    {
+      "date": "2026-12-30",
+      "session": "morning",
+      "generatedAt": "2026-12-30T21:16:22.406Z",
+      "temperature": {
+        "score": 52,
+        "label": "中性偏穩",
+        "lamp": "yellow"
+      },
+      "dailyTrend": "bear",
+      "conclusion": "訊號中性偏穩，適合觀察確認而非追逐單一題材。",
+      "verification": null
+    },
     {
       "date": "2026-12-30",
       "session": "noon",
@@ -3490,19 +3503,6 @@
       "date": "2026-08-16",
       "session": "night",
       "generatedAt": "2026-08-16T15:32:55.525Z",
-      "temperature": {
-        "score": 57,
-        "label": "中性偏穩",
-        "lamp": "yellow"
-      },
-      "dailyTrend": "bear",
-      "conclusion": "訊號中性偏穩，適合觀察確認而非追逐單一題材。",
-      "verification": null
-    },
-    {
-      "date": "2026-08-16",
-      "session": "noon",
-      "generatedAt": "2026-08-16T04:47:12.035Z",
       "temperature": {
         "score": 57,
         "label": "中性偏穩",
